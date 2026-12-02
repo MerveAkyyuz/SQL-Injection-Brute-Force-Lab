@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local database and application logs
+*.db
+*.sqlite
+*.sqlite3
+logs.txt
+
+# IDE settings
+.idea/
